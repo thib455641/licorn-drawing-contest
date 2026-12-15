@@ -107,6 +107,7 @@ class PollView(discord.ui.View):
             await interaction.response.send_message("⚠️ Aucun vote n'a été enregistré !", ephemeral=True)
             return
 
+        # Comptage des votes par ID de dessin
         vote_counts = {}
         for drawing_id in self.votes.values():
             vote_counts[drawing_id] = vote_counts.get(drawing_id, 0) + 1
@@ -114,6 +115,7 @@ class PollView(discord.ui.View):
         max_votes = max(vote_counts.values())
         winner_ids = [d_id for d_id, count in vote_counts.items() if count == max_votes]
 
+        # Mise à jour du fichier JSON
         contests = load_json(CONTESTS_FILE)
         updated = False
         winner_names = []
@@ -135,15 +137,28 @@ class PollView(discord.ui.View):
 
         winners_str = ", ".join(f"**{name}**" for name in set(winner_names))
 
+        # --- CONSTRUCTION DU DÉTAIL DES RÉSULTATS ---
+        details_lines = []
+        for idx, d in enumerate(self.drawings, start=1):
+            count = vote_counts.get(d["id"], 0)
+            vote_word = "vote" if count <= 1 else "votes"
+            details_lines.append(f"• **N°{idx}** ({d['author_display_name']}) = **{count}** {vote_word}")
+        
+        details_str = "\n".join(details_lines)
+
+        # Désactivation du menu et du bouton
         for child in self.children:
             child.disabled = True
         await interaction.message.edit(view=self)
 
+        # Message final
         result_msg = (
             f"🎉 **Le sondage pour le concours '{self.contest_title}' est terminé !** 🎉\n\n"
             f"🏆 **Vainqueur(s) ({max_votes} vote(s)) :** {winners_str}\n"
-            f"📊 Nombre total de votants : {len(self.votes)}\n\n"
-            f" Le site web a été automatiquement mis à jour avec le(s) gagnant(s) !"
+            f"📊 **Nombre total de votants :** {len(self.votes)}\n\n"
+            f"📋 **Détail des résultats :**\n"
+            f"{details_str}\n\n"
+            f"Le site web a été automatiquement mis à jour avec le(s) gagnant(s) !"
         )
         await interaction.response.send_message(result_msg)
 
@@ -238,14 +253,14 @@ async def new_contest(ctx, *, title: str):
     save_json(CONTESTS_FILE, contests)
 
     target_channel = bot.get_channel(CHANNEL_ID)
-    announcement = (
-        f"@everyone \n un nouveau concours est lancé !!! \n"
-        f"le thème du concours est **{title}** alors balancez vos plus belles créations sur le sujet pour essayer de gagner !!! \n"
-        f"(Début : {now_iso[:10]})"
-    )
+    #announcement = (
+    #    f"@everyone \n un nouveau concours est lancé !!! \n"
+    #    f"le thème du concours est **{title}** alors balancez vos plus belles créations sur le sujet pour essayer de gagner !!! \n"
+    #    f"(Début : {now_iso[:10]})"
+    #)
 
     if target_channel:
-        await target_channel.send(announcement)
+    #    await target_channel.send(announcement)
         if ctx.channel.id != CHANNEL_ID:
             await ctx.send(f"✅ Concours **{title}** créé et annonce envoyée dans <#{CHANNEL_ID}> !")
     else:

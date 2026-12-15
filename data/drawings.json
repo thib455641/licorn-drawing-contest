@@ -100,46 +100,6 @@
     "contest_title": "Hors concours"
   },
   {
-    "id": "1558555468371333191",
-    "filename": "1558555468371333191.jpg",
-    "local_path": "",
-    "author_display_name": "",
-    "pfp": "./images/pfp/759766636520931328.png",
-    "created_at": "",
-    "contest_id": "",
-    "contest_title": ""
-  },
-  {
-    "id": "1558555468945825945",
-    "filename": "1558555468945825945.jpg",
-    "local_path": "",
-    "author_display_name": "",
-    "pfp": "./images/pfp/759766636520931328.png",
-    "created_at": "",
-    "contest_id": "",
-    "contest_title": ""
-  },
-  {
-    "id": "1558555841026719906",
-    "filename": "1558555841026719906.jpg",
-    "local_path": "",
-    "author_display_name": "",
-    "pfp": "./images/pfp/759766636520931328.png",
-    "created_at": "",
-    "contest_id": "",
-    "contest_title": ""
-  },
-  {
-    "id": "1558556212750979072",
-    "filename": "1558556212750979072.jpg",
-    "local_path": "",
-    "author_display_name": "",
-    "pfp": "./images/pfp/759766636520931328.png",
-    "created_at": "",
-    "contest_id": "",
-    "contest_title": ""
-  },
-  {
     "id": "1558790028308643910",
     "filename": "1558790028308643910.jpg",
     "local_path": "./images/drawings/1558790028308643910.jpg",
@@ -238,5 +198,195 @@
     "created_at": "2026-10-27T13:12:40.659000+00:00",
     "contest_id": "hors_concours",
     "contest_title": "Hors concours"
+  },
+  {
+    "id": "1564830382283686080",
+    "filename": "1564830382283686080.jpg",
+    "local_path": "./images/drawings/1564830382283686080.jpg",
+    "author_display_name": "70 72 6F 75 74",
+    "pfp": "./images/pfp/804241677639352320.png",
+    "created_at": "2026-10-28T02:37:16.352000+00:00",
+    "contest_id": "concours_2",
+    "contest_title": "horreur"
+  },
+  {
+    "id": "1564951145099563038",
+    "filename": "1564951145099563038.jpg",
+    "local_path": "./images/drawings/1564951145099563038.jpg",
+    "author_display_name": "Lupin 0607",
+    "pfp": "./images/pfp/1489255805529096404.png",
+    "created_at": "2026-10-28T10:37:08.572000+00:00",
+    "contest_id": "concours_2",
+    "contest_title": "horreur"
+  },
+  {
+    "id": "1564951145611530280",
+    "filename": "1564951145611530280.jpg",
+    "local_path": "./images/drawings/1564951145611530280.jpg",
+    "author_display_name": "Lupin 0607",
+    "pfp": "./images/pfp/1489255805529096404.png",
+    "created_at": "2026-10-28T10:37:08.572000+00:00",
+    "contest_id": "concours_2",
+    "contest_title": "horreur"
+  },
+  {
+    "id": "1565018821872451694",
+    "filename": "1565018821872451694.jpg",
+    "local_path": "./images/drawings/1565018821872451694.jpg",
+    "author_display_name": "Pi(ña)coco(lada)",
+    "pfp": "./images/pfp/1295492240634020001.png",
+    "created_at": "2026-10-28T15:06:03.847000+00:00",
+    "contest_id": "concours_2",
+    "contest_title": "horreur"
+  },
+  {
+    "id": "1565033908423360614",
+    "filename": "1565033908423360614.jpg",
+    "local_path": "",
+    "author_display_name": "",
+    "pfp": "./images/pfp/1295492240634020001.png",
+    "created_at": "",
+    "contest_id": "",
+    "contest_title": ""
+  },
+  {
+    "id": "1565280392661962792",
+    "filename": "1565280392661962792.jpg",
+    "local_path": "./images/drawings/1565280392661962792.jpg",
+    "author_display_name": "Lupin 0607",
+    "pfp": "./images/pfp/1489255805529096404.png",
+    "created_at": "2026-10-29T08:25:27.186000+00:00",
+    "contest_id": "concours_2",
+    "contest_title": "horreur"
+  },
+  {
+    "id": "1565353443345043506",
+    "filename": "1565353443345043506.jpg",
+    "local_path": "./images/drawings/1565353443345043506.jpg",
+    "author_display_name": "70 72 6F 75 74",
+    "pfp": "./images/pfp/804241677639352320.png",
+    "created_at": "2026-10-29T13:15:43.872000+00:00",
+    "contest_id": "concours_2",
+    "contest_title": "horreur"
+  },
+  {
+    "id": "1565708474040451132",
+    "filename": "1565708474040451132.jpg",
+    "local_path": "./images/drawings/1565708474040451132.jpg",
+    "author_display_name": "Lupin 0607",
+    "pfp": "./images/pfp/1489255805529096404.png",
+    "created_at": "2026-10-30T12:46:29.672000+00:00",
+    "contest_id": "concours_2",
+    "contest_title": "horreur"
+  },
+  {
+    "id": "1568663973807656980",
+    "filename": "1568663973807656980.jpg",
+    "local_path": "./images/drawings/1568663973807656980.jpg",
+    "author_display_name": "Lupin 0607",
+    "pfp": "./images/pfp/1489255805529096404.png",
+    "created_at": "2026-11-07T16:30:35.873000+00:00",
+    "contest_id": "concours_3",
+    "contest_title": "Souvenir automnal"
+  },
+  {
+    "id": "1570065773924319292",
+    "filename": "1570065773924319292.jpg",
+    "local_path": "./images/drawings/1570065773924319292.jpg",
+    "author_display_name": "Lupin 0607",
+    "pfp": "./images/pfp/1489255805529096404.png",
+    "created_at": "2026-11-11T13:20:51.126000+00:00",
+    "contest_id": "concours_3",
+    "contest_title": "Souvenir automnal"
+  },
+  {
+    "id": "1570139072700092466",
+    "filename": "1570139072700092466.jpg",
+    "local_path": "./images/drawings/1570139072700092466.jpg",
+    "author_display_name": "Lupin 0607",
+    "pfp": "./images/pfp/1489255805529096404.png",
+    "created_at": "2026-11-11T18:12:06.785000+00:00",
+    "contest_id": "concours_3",
+    "contest_title": "Souvenir automnal"
+  },
+  {
+    "id": "1572139134292598865",
+    "filename": "1572139134292598865.jpg",
+    "local_path": "./images/drawings/1572139134292598865.jpg",
+    "author_display_name": "Lupin 0607",
+    "pfp": "./images/pfp/1489255805529096404.png",
+    "created_at": "2026-11-17T06:39:38.616000+00:00",
+    "contest_id": "concours_3",
+    "contest_title": "Souvenir automnal"
+  },
+  {
+    "id": "1572900583961006202",
+    "filename": "1572900583961006202.jpg",
+    "local_path": "./images/drawings/1572900583961006202.jpg",
+    "author_display_name": "Lupin 0607",
+    "pfp": "./images/pfp/1489255805529096404.png",
+    "created_at": "2026-11-19T09:05:22.373000+00:00",
+    "contest_id": "concours_3",
+    "contest_title": "Souvenir automnal"
+  },
+  {
+    "id": "1576729837685440622",
+    "filename": "1576729837685440622.jpg",
+    "local_path": "./images/drawings/1576729837685440622.jpg",
+    "author_display_name": "Pi(ña)coco(lada)",
+    "pfp": "./images/pfp/1295492240634020001.png",
+    "created_at": "2026-11-29T22:41:28.026000+00:00",
+    "contest_id": "concours_3",
+    "contest_title": "Souvenir automnal"
+  },
+  {
+    "id": "1576729838532829214",
+    "filename": "1576729838532829214.jpg",
+    "local_path": "./images/drawings/1576729838532829214.jpg",
+    "author_display_name": "Pi(ña)coco(lada)",
+    "pfp": "./images/pfp/1295492240634020001.png",
+    "created_at": "2026-11-29T22:41:28.026000+00:00",
+    "contest_id": "concours_3",
+    "contest_title": "Souvenir automnal"
+  },
+  {
+    "id": "1576729838973096096",
+    "filename": "1576729838973096096.jpg",
+    "local_path": "./images/drawings/1576729838973096096.jpg",
+    "author_display_name": "Pi(ña)coco(lada)",
+    "pfp": "./images/pfp/1295492240634020001.png",
+    "created_at": "2026-11-29T22:41:28.026000+00:00",
+    "contest_id": "concours_3",
+    "contest_title": "Souvenir automnal"
+  },
+  {
+    "id": "1576729839396982945",
+    "filename": "1576729839396982945.jpg",
+    "local_path": "./images/drawings/1576729839396982945.jpg",
+    "author_display_name": "Pi(ña)coco(lada)",
+    "pfp": "./images/pfp/1295492240634020001.png",
+    "created_at": "2026-11-29T22:41:28.026000+00:00",
+    "contest_id": "concours_3",
+    "contest_title": "Souvenir automnal"
+  },
+  {
+    "id": "1576729905977098401",
+    "filename": "1576729905977098401.jpg",
+    "local_path": "./images/drawings/1576729905977098401.jpg",
+    "author_display_name": "Pi(ña)coco(lada)",
+    "pfp": "./images/pfp/1295492240634020001.png",
+    "created_at": "2026-11-29T22:41:43.874000+00:00",
+    "contest_id": "concours_3",
+    "contest_title": "Souvenir automnal"
+  },
+  {
+    "id": "1577208045493162047",
+    "filename": "1577208045493162047.jpg",
+    "local_path": "./images/drawings/1577208045493162047.jpg",
+    "author_display_name": "Lupin 0607",
+    "pfp": "./images/pfp/1489255805529096404.png",
+    "created_at": "2026-12-01T06:21:41.263000+00:00",
+    "contest_id": "concours_3",
+    "contest_title": "Souvenir automnal"
   }
 ]
