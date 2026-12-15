@@ -286,8 +286,8 @@
     "author_display_name": "Lupin 0607",
     "pfp": "./images/pfp/1489255805529096404.png",
     "created_at": "2026-11-07T16:30:35.873000+00:00",
-    "contest_id": "concours_3",
-    "contest_title": "Souvenir automnal"
+    "contest_id": "hors_concours",
+    "contest_title": "Hors concours"
   },
   {
     "id": "1570065773924319292",
@@ -296,8 +296,8 @@
     "author_display_name": "Lupin 0607",
     "pfp": "./images/pfp/1489255805529096404.png",
     "created_at": "2026-11-11T13:20:51.126000+00:00",
-    "contest_id": "concours_3",
-    "contest_title": "Souvenir automnal"
+    "contest_id": "hors_concours",
+    "contest_title": "Hors concours"
   },
   {
     "id": "1570139072700092466",
@@ -306,8 +306,8 @@
     "author_display_name": "Lupin 0607",
     "pfp": "./images/pfp/1489255805529096404.png",
     "created_at": "2026-11-11T18:12:06.785000+00:00",
-    "contest_id": "concours_3",
-    "contest_title": "Souvenir automnal"
+    "contest_id": "hors_concours",
+    "contest_title": "Hors concours"
   },
   {
     "id": "1572139134292598865",
@@ -316,8 +316,8 @@
     "author_display_name": "Lupin 0607",
     "pfp": "./images/pfp/1489255805529096404.png",
     "created_at": "2026-11-17T06:39:38.616000+00:00",
-    "contest_id": "concours_3",
-    "contest_title": "Souvenir automnal"
+    "contest_id": "hors_concours",
+    "contest_title": "Hors concours"
   },
   {
     "id": "1572900583961006202",
@@ -326,8 +326,8 @@
     "author_display_name": "Lupin 0607",
     "pfp": "./images/pfp/1489255805529096404.png",
     "created_at": "2026-11-19T09:05:22.373000+00:00",
-    "contest_id": "concours_3",
-    "contest_title": "Souvenir automnal"
+    "contest_id": "hors_concours",
+    "contest_title": "Hors concours"
   },
   {
     "id": "1576729837685440622",
@@ -336,8 +336,8 @@
     "author_display_name": "Pi(ña)coco(lada)",
     "pfp": "./images/pfp/1295492240634020001.png",
     "created_at": "2026-11-29T22:41:28.026000+00:00",
-    "contest_id": "concours_3",
-    "contest_title": "Souvenir automnal"
+    "contest_id": "hors_concours",
+    "contest_title": "Hors concours"
   },
   {
     "id": "1576729838532829214",
@@ -346,8 +346,8 @@
     "author_display_name": "Pi(ña)coco(lada)",
     "pfp": "./images/pfp/1295492240634020001.png",
     "created_at": "2026-11-29T22:41:28.026000+00:00",
-    "contest_id": "concours_3",
-    "contest_title": "Souvenir automnal"
+    "contest_id": "hors_concours",
+    "contest_title": "Hors concours"
   },
   {
     "id": "1576729838973096096",
@@ -356,8 +356,8 @@
     "author_display_name": "Pi(ña)coco(lada)",
     "pfp": "./images/pfp/1295492240634020001.png",
     "created_at": "2026-11-29T22:41:28.026000+00:00",
-    "contest_id": "concours_3",
-    "contest_title": "Souvenir automnal"
+    "contest_id": "hors_concours",
+    "contest_title": "Hors concours"
   },
   {
     "id": "1576729839396982945",
@@ -366,8 +366,8 @@
     "author_display_name": "Pi(ña)coco(lada)",
     "pfp": "./images/pfp/1295492240634020001.png",
     "created_at": "2026-11-29T22:41:28.026000+00:00",
-    "contest_id": "concours_3",
-    "contest_title": "Souvenir automnal"
+    "contest_id": "hors_concours",
+    "contest_title": "Hors concours"
   },
   {
     "id": "1576729905977098401",
@@ -376,8 +376,8 @@
     "author_display_name": "Pi(ña)coco(lada)",
     "pfp": "./images/pfp/1295492240634020001.png",
     "created_at": "2026-11-29T22:41:43.874000+00:00",
-    "contest_id": "concours_3",
-    "contest_title": "Souvenir automnal"
+    "contest_id": "hors_concours",
+    "contest_title": "Hors concours"
   },
   {
     "id": "1577208045493162047",
@@ -386,7 +386,7 @@
     "author_display_name": "Lupin 0607",
     "pfp": "./images/pfp/1489255805529096404.png",
     "created_at": "2026-12-01T06:21:41.263000+00:00",
-    "contest_id": "concours_3",
-    "contest_title": "Souvenir automnal"
+    "contest_id": "hors_concours",
+    "contest_title": "Hors concours"
   }
 ]
