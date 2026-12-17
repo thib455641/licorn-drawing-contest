@@ -4,6 +4,15 @@ from pathlib import Path
 JSON_PATH = Path("drawings.json")
 DRAWINGS_DIR = Path("../images/drawings")
 
+PLACEHOLDER_FIELDS = {
+    "local_path": "",
+    "author_display_name": "",
+    "pfp": "./images/pfp/1295492240634020001.png",
+    "created_at": "",
+    "contest_id": "",
+    "contest_title": "",
+}
+
 
 def main() -> None:
     if not JSON_PATH.exists():
@@ -20,13 +29,17 @@ def main() -> None:
     with JSON_PATH.open("r", encoding="utf-8") as f:
         data = json.load(f)
 
-    initial_count = len(data)
-    cleaned_data = [
-        item
-        for item in data
-        if item.get("filename", "").lower() in existing_files
-    ]
-    removed_count = initial_count - len(cleaned_data)
+    updated_count = 0
+    cleaned_data = []
+
+    for item in data:
+        filename = item.get("filename", "")
+        if filename.lower() not in existing_files:
+            updated_item = {**item, **PLACEHOLDER_FIELDS}
+            cleaned_data.append(updated_item)
+            updated_count += 1
+        else:
+            cleaned_data.append(item)
 
     # Sauvegarde automatique d'une copie de sécurité avant d'écraser drawings.json
     backup_path = JSON_PATH.with_suffix(".json.bak")
@@ -36,7 +49,10 @@ def main() -> None:
     with JSON_PATH.open("w", encoding="utf-8") as f:
         json.dump(cleaned_data, f, ensure_ascii=False, indent=2)
 
-    print(f"Terminé : {removed_count} entrée(s) supprimée(s), {len(cleaned_data)} conservée(s).")
+    print(
+        f"Terminé : {updated_count} entrée(s) neutralisée(s), "
+        f"{len(cleaned_data) - updated_count} inchangée(s) sur {len(cleaned_data)} au total."
+    )
     print(f"Sauvegarde créée : {backup_path}")
 
 
